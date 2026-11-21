@@ -2,6 +2,11 @@
 
 A clone of the CodeWithHarry website navbar, built with plain HTML and CSS to practice layout and styling with Flexbox.
 
+## Live Demo
+[View the live site](https://sugosh1.github.io/Navbar-Clone/)
+
+
+
 ![Screenshot](screenshot/photo.png)
 
 ## Features
