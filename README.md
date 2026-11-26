@@ -34,7 +34,7 @@ A clone of the CodeWithHarry website navbar, built with plain HTML and CSS to pr
 
 ## Known Limitations
 - Not responsive yet (no media queries)
-- Button has no functionality (no JavaScript)
+- Buttons have no functionality (no JavaScript)
 
 ## Disclaimer
 For educational purposes only. Not affiliated with CodeWithHarry.
